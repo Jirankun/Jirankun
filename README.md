@@ -29,7 +29,7 @@
 
 **Mobile & Environment:**
 
-![Kotlin](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/kotlin.svg) ![Compose](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/jetpackcompose.svg) ![Android](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/android.svg) ![Gradle](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/gradle.svg) ![Androidstudio](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/android_studio.svg) ![Github](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/github.svg) ![Git](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/git.svg) ![Code-OSS](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/codeoss_badge.svg) ![CachyOS](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/all/cachyos_badge.svg) ![Cloudflare](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/cloudflare.svg)
+![Kotlin](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/kotlin.svg) ![Compose](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/jetpackcompose.svg) ![Android](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/android.svg) ![Gradle](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/gradle.svg) ![Androidstudio](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/android_studio.svg) ![Github](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/github.svg) ![Git](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/git.svg) ![Code-OSS](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/codeoss_badge.svg) ![CachyOS](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/cachyos_badge.svg) ![Cloudflare](https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/badge/cloudflare.svg)
 
 ---
 
