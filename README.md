@@ -72,11 +72,11 @@
 
 ---
 
-### GitHub Analytics
+### Hack A Time Analytics
 
 <div align="center">
-  <a href="https://github.com/Jirankun">
-    <img width="700" src="https://yourinsights.vercel.app/api/insight?username=Jirankun&theme=github_light&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true&hide_langs=Text,MDX,Astro" alt="Zhyllan Fyllah Commit stats" />
+  <a href="https://hackatime.hackclub.com/@Jirankun">
+    <img width="900" src="https://hackatime.zhyllanfyllah.my.id/api/hackatimeStats?components=1&component1_type=all_projs&theme=latte_red&border_width=1&border_radius=4&scale=true" alt="Zhyllan Fyllah Hack Time Stats" />
   </a>
 </div>
 
