@@ -66,4 +66,4 @@ Contact
 <a href="https://zhyllanfyllah.my.id/open?mail" target="_blank"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://instagram.com/jirankun_dev" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://x.com/jirankun_dev" target="_blank"><img src="https://img.shields.io/badge/Twitter-000000?style=flat&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://coffe.zhyllanfyllah.my.id" target="_blank"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" /></a>
+<a href="https://zhyllanfyllah.my.id/kirim-donasi" target="_blank"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" /></a>
