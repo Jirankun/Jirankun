@@ -4,7 +4,7 @@
   <img src="https://cdn.zhyllanfyllah.my.id/cdn/privite/assets/all/banner.png" width="100%" style="border-radius: 30px;" alt="Banner" />
 </a>
 
-Student at SMKN 1 Lembah Melintang, majoring in Computer and Network Engineering (TKJ). Interested in web development, Android app development. Daily driving CachyOS.
+Student at SMKN 1 Lembah Melintang, majoring in Computer and Network Engineering (TKJ). Interested in web development, Android app development. Daily use CachyOS.
 
 ---
 
