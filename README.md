@@ -36,7 +36,7 @@ Activity
 Hackatime
 
 <a href="https://hackatime.hackclub.com/@Jirankun">
-  <img width="900" src="https://hackatime.zhyllanfyllah.my.id/api/hackatimeStats?components=1&component1_type=all_projs&theme=latte_red&border_width=1&border_radius=4&scale=true" alt="Zhyllan Fyllah Hack Time Stats" />
+  <img width="900" src="https://hackatime.zhyllanfyllah.my.id/api/hackatimeStats?components=5&component1_type=basic&component1_hide_total_time=true&component2_type=heatmap&component2_heading_type=compact&component3_type=weekly&component3_chart_type=radar&component3_heading_type=compact&component3_hide_total=true&component3_mixed_colors=true&component4_type=weekly_projs&component4_hide_total=true&component5_type=all_projs&theme=cherry_blossom&scale=true&show_header=false&show_logo=false" alt="Zhyllan Fyllah Hack Time Stats" />
 </a>
 
 Commit History
